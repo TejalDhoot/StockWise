@@ -214,8 +214,8 @@ StockWise determines product availability using the following conditions:
 ![StockWise Categories](screenshot/categories.png)
 
 ### Transactions
-![StockWise Transactions]screenshot\transaction (1).png
-![StockWise Transactions]screenshot\transaction (2).png
+![StockWise Transactions](screenshot\transaction (1).png)
+![StockWise Transactions](screenshot\transaction (2).png)
 
 ## Testing
 
