@@ -107,7 +107,7 @@ StockWise/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/TejalDhoot/StockWise.git
 cd StockWise
 ```
 
@@ -214,8 +214,8 @@ StockWise determines product availability using the following conditions:
 ![StockWise Categories](screenshot/categories.png)
 
 ### Transactions
-![StockWise Transactions](screenshot/transaction(1).png)
-![StockWise Transactions](screenshot/transaction(2).png)
+![StockWise Transactions]screenshot\transaction (1).png
+![StockWise Transactions]screenshot\transaction (2).png
 
 ## Testing
 
